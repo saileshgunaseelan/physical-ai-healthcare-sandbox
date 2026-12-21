@@ -1,0 +1,12 @@
+# Large files and generated output stay out of git
+data/*
+models/*
+!data/.gitkeep
+!models/.gitkeep
+__pycache__/
+*.pyc
+.venv/
+*.usd
+*.usdc
+logs/
+outputs/
